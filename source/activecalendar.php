@@ -501,7 +501,7 @@ class ActiveCalendar
      * @param mixed $class   [optional] The HTML class (default:false)
      * @param mixed $id      [optional] The HTML id (default:false)
      */
-    public function setEventContent($year, $month, $day, $hour = false, $minute = false, $content, $url = false, $class = false, $id = false)
+    public function setEventContent($year, $month, $day, $hour = false, $minute = false, $content = "", $url = false, $class = false, $id = false)
     {
         if (!$hour) {
             $hour = 0;
@@ -995,10 +995,10 @@ class ActiveCalendar
     /**
      * This method creates each td tag of the month body
      *
-     * @param int  $day   The day
-     * @param int  $month [optional] The month
-     * @param int  $year  [optional] The year
-     * @param bool $year  [optional] wether it is a day of the current month or not
+     * @param int      $day   The day
+     * @param bool|int $month [optional] The month
+     * @param bool|int $year  [optional] wether it is a day of the current month or not
+     * @param bool     $noMonth
      *
      * @return string HTML
      */
